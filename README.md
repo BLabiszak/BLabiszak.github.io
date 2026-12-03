@@ -10,8 +10,9 @@ Plain HTML, CSS and JavaScript. No framework, no external fonts or icon librarie
 |---|---|
 | Add or fix a **publication** | `data/publications.yml` — see below |
 | Post a **news** item | the `<ul class="news-grid">` in `index.html` (newest first, keep four) |
-| Add a **student** | the `.mentoring` block in `index.html` |
-| Change bio, research themes, teaching, contact | `index.html` |
+| Add a **student** | the Theses group in `teaching.html` |
+| Change bio, research themes, contact | `index.html` |
+| Change **courses** | `teaching.html` |
 | Colours, typography, layout | `assets/site.css` (theme tokens are at the top) |
 
 ### Adding a publication
@@ -35,9 +36,10 @@ To build locally instead: `pip install pyyaml && python3 tools/build_publication
 
 ## Files
 
-- `index.html` — homepage (about, research, news, selected papers, teaching & mentoring, contact)
+- `index.html` — homepage (about, research, news, selected papers, contact)
 - `publications.html` — full, filterable publication list, plus talks & posters
 - `grants.html` — grants & projects (edit by hand)
+- `teaching.html` — courses and thesis mentoring
 - `404.html` — the "lost to genetic drift" page
 - `data/publications.yml` — publication data (source of truth)
 - `tools/build_publications.py` — renders the YAML into the pages + BibTeX
