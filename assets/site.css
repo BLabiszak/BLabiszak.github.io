@@ -21,7 +21,7 @@
   --muted: #bcc8bd;
   --line: #425549;
   --accent: #c2d49e;
-  --forest: #10291f;
+  --forest: #0d1a14;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-height) + 24px); }
@@ -146,13 +146,12 @@ h1 { font: clamp(3.7rem, 5.7vw, 5rem)/.99 var(--serif); letter-spacing: -.05em; 
 .highlight-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; color: var(--accent); gap: 8px; }
 .selected-footer { margin-top: 26px; display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: center; }
 .selected-footer p { font-size: 14px; color: var(--muted); }
-.data-band { display: flex; justify-content: space-between; align-items: center; gap: 28px; padding: 28px 32px; margin-bottom: 72px; background: var(--surface); border-left: 2px solid var(--accent); }
+.data-band { display: flex; justify-content: space-between; align-items: center; gap: 28px; padding: 28px 0; margin-bottom: 72px; background: none; border-block: 1px solid var(--line); }
 .data-band h2 { font-size: 28px; margin-top: 6px; }
 .data-band p:not(.kicker) { margin-top: 8px; color: var(--muted); font-size: 15px; }
 .data-band .button { flex-shrink: 0; }
 
 /* Courses and supervision have separate, identifiable blocks. */
-.teaching-section { background: var(--surface); }
 .courses { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; }
 .course { display: flex; gap: 20px; padding-block: 22px; border-top: 1px solid var(--line); }
 .course-number { font: 13px/1.7 var(--sans); padding-top: 4px; color: var(--accent); }
@@ -301,7 +300,7 @@ h1 { font: clamp(3.7rem, 5.7vw, 5rem)/.99 var(--serif); letter-spacing: -.05em; 
   .highlight .pub-journal { font-size: 11px; }
   .highlight h3 { font-size: 23px; }
   .pub-authors { font-size: 13px; }
-  .data-band { display: block; padding: 24px; margin-bottom: 48px; }
+  .data-band { display: block; padding: 24px 0; margin-bottom: 48px; }
   .data-band .button { margin-top: 20px; }
   .courses { grid-template-columns: 1fr; }
   .course { padding-block: 20px; }
