@@ -31,6 +31,7 @@
   pages: "123531"
   doi: ""            # TODO: add DOI
   topics: [scots-pine, adaptation, conservation]
+  featured: true
 
 - id: labiszak2025repeatable
   authors: [Łabiszak B., Szczepański S., Wachowiak W.]
@@ -90,7 +91,7 @@
   doi: 10.1186/s12870-024-05732-y
   topics: [hybridisation, organellar]
   oa: true
-  featured: true
+  featured: false
   tldr: "Admixture was detected in contact zones, while the sampled allopatric populations showed no evidence of mixed ancestry."
 
 - id: labiszak2024midpleistocene
