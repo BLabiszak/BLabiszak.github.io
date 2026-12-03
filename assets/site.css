@@ -380,3 +380,14 @@ h1 { font: clamp(3.7rem, 5.7vw, 5rem)/.99 var(--serif); letter-spacing: -.05em; 
 .year-group .mentoring-intro { margin: 10px 0 32px; }
 .year-group .mentoring-intro a { text-decoration: underline; }
 .course-number { min-width: 22px; font-variant-numeric: tabular-nums; }
+
+/* Homepage links to subpages */
+.more-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-bottom: 72px; }
+.more-link { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 22px 48px 22px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.more-link:hover { text-decoration: none; }
+.more-link:hover .more-title, .more-link:hover .more-arrow { color: var(--accent); }
+.more-title { font: 28px/1.2 var(--serif); letter-spacing: -.015em; }
+.more-desc { color: var(--muted); font-size: 15px; }
+.more-arrow { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); font-size: 24px; transition: transform .18s; }
+.more-link:hover .more-arrow { transform: translate(4px, -50%); }
+@media (max-width: 760px) { .more-links { grid-template-columns: 1fr; gap: 0; margin-bottom: 48px; } .more-link + .more-link { border-top: 0; } .more-title { font-size: 24px; } }
